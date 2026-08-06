@@ -3,7 +3,8 @@ import React, { useEffect, useState } from "react";
 import { getSiteContent, submitContactRequest } from "../api/client.js";
 import { useLiveStats } from "../realtime/useLiveStats.js";
 import { fallbackContent } from "./fallbackContent.js";
-
+import Placement from "./Placement";
+import "./Placement.css";
 const courseIcons = [Code2, GraduationCap, BookOpen, Network, DatabaseZap];
 const pageTitles = {
   home: "Home",
@@ -163,7 +164,7 @@ function HomePage({ content, liveStats }) {
     <>
       <Hero content={content} liveStats={liveStats} />
       <Courses courses={content.courses} compact />
-      <Placement partners={content.partners} />
+      <Placement />
       <Benefits benefits={content.benefits} compact />
       <SocialProof testimonials={content.testimonials} courses={content.courses} compact />
     </>
@@ -194,7 +195,7 @@ function PlacementsPage({ partners }) {
   return (
     <>
       <PageHero title="Placement Support" highlight="Placement" subtitle="Resume help, mock interviews, aptitude training, and hiring partner connects." />
-      <Placement partners={partners} />
+      <Placement />
     </>
   );
 }
@@ -328,28 +329,28 @@ function Courses({ courses, compact = false }) {
   );
 }
 
-function Placement({ partners }) {
-  return (
-    <section className="placement-band" id="placements">
-      <div className="student-visual">
-        <CheckCircle2 size={54} />
-      </div>
-      <div>
-        <h2>We Don&apos;t Just Train,<br />We Get You Hired!</h2>
-        {["Resume & Profile Building", "Mock Interviews", "Aptitude & Soft Skills Training", "End to End Placement Support"].map((item) => (
-          <p className="check-line" key={item}><CheckCircle2 size={18} />{item}</p>
-        ))}
-        <a className="outline-orange" href="/contact">Contact Placement Team <ChevronRight size={16} /></a>
-      </div>
-      <div className="partners">
-        <h3>Our Placement Partners</h3>
-        <div className="partner-grid">
-          {partners.map((partner) => <span key={partner}>{partner}</span>)}
-        </div>
-      </div>
-    </section>
-  );
-}
+// function Placement({ partners }) {
+//   return (
+//     <section className="placement-band" id="placements">
+//       <div className="student-visual">
+//         <CheckCircle2 size={54} />
+//       </div>
+//       <div>
+//         <h2>We Don&apos;t Just Train,<br />We Get You Hired!</h2>
+//         {["Resume & Profile Building", "Mock Interviews", "Aptitude & Soft Skills Training", "End to End Placement Support"].map((item) => (
+//           <p className="check-line" key={item}><CheckCircle2 size={18} />{item}</p>
+//         ))}
+//         <a className="outline-orange" href="/contact">Contact Placement Team <ChevronRight size={16} /></a>
+//       </div>
+//       <div className="partners">
+//         <h3>Our Placement Partners</h3>
+//         <div className="partner-grid">
+//           {partners.map((partner) => <span key={partner}>{partner}</span>)}
+//         </div>
+//       </div>
+//     </section>
+//   );
+// }
 
 function Benefits({ benefits, compact = false }) {
   const icons = [Users, BriefcaseBusiness, BookOpen, CalendarClock, Award, ShieldCheck];
