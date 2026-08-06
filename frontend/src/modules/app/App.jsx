@@ -273,7 +273,7 @@ function Hero({ content, liveStats }) {
           <small>No job, no full payment</small>
         </div>
         <div className="hero-list">
-          <span><Star fill="currentColor" />4+ Years of Experience</span>
+          <span><Star fill="currentColor" />7+ Years of Experience</span>
           <span><GraduationCap />Expert Trainers & Mentors</span>
           <span><Lightbulb />Industry Oriented Training</span>
           <span><Target />100% Placement Assistance</span>
