@@ -4,7 +4,6 @@ import { getSiteContent, submitContactRequest } from "../api/client.js";
 import { useLiveStats } from "../realtime/useLiveStats.js";
 import { fallbackContent } from "./fallbackContent.js";
 import Placement from "./Placement";
-import "./Placement.css";
 const courseIcons = [Code2, GraduationCap, BookOpen, Network, DatabaseZap];
 const pageTitles = {
   home: "Home",
