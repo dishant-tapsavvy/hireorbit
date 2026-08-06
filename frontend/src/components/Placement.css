@@ -1,539 +1,1446 @@
-/* ===========================================
-   PLACEMENT SECTION
-=========================================== */
+/* =========================================================
+   HIREORBIT PLACEMENT SECTION
+   PREMIUM VERSION
+========================================================= */
 
 .placement-section {
-  position: relative;
-  overflow: hidden;
-  background: linear-gradient(135deg, #08111f, #0b1424, #111827);
-  padding: 100px 20px;
-  color: #fff;
+    position: relative;
+    overflow: hidden;
+    padding: 70px 20px;
+    background: linear-gradient(135deg, #07111d, #0d1728, #111827);
+    color: #fff;
 }
 
 .placement-container {
-  max-width: 1400px;
-  margin: auto;
-  position: relative;
-  z-index: 5;
+    max-width: 1280px;
+    margin: auto;
+    position: relative;
+    z-index: 2;
 }
 
+/* =========================================================
+   BACKGROUND
+========================================================= */
+
 .placement-bg-circle {
-  position: absolute;
-  border-radius: 50%;
-  filter: blur(120px);
-  opacity: .18;
+    position: absolute;
+    border-radius: 50%;
+    filter: blur(120px);
+    opacity: .15;
 }
 
 .circle-1 {
-  width: 420px;
-  height: 420px;
-  background: #ff8c00;
-  top: -150px;
-  left: -120px;
+    width: 380px;
+    height: 380px;
+    background: #ff7a00;
+    top: -120px;
+    left: -120px;
 }
 
 .circle-2 {
-  width: 500px;
-  height: 500px;
-  background: #2563eb;
-  right: -150px;
-  bottom: -180px;
+    width: 420px;
+    height: 420px;
+    background: #2563eb;
+    right: -150px;
+    bottom: -180px;
 }
 
-/* ===========================================
+/* =========================================================
    HEADER
-=========================================== */
+========================================================= */
 
 .placement-header {
-  text-align: center;
-  max-width: 900px;
-  margin: auto;
-  margin-bottom: 70px;
+    text-align: center;
+    max-width: 820px;
+    margin: auto;
+    margin-bottom: 45px;
 }
 
 .placement-badge {
-  display: inline-flex;
-  align-items: center;
-  gap: 8px;
-  padding: 10px 18px;
-  border-radius: 100px;
-  background: rgba(255,140,0,.12);
-  color: #ff9d1d;
-  border: 1px solid rgba(255,140,0,.25);
-  font-weight: 600;
-  margin-bottom: 25px;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+
+    padding: 10px 20px;
+
+    background: rgba(255, 122, 0, .12);
+
+    border: 1px solid rgba(255, 122, 0, .25);
+
+    color: #ff9d28;
+
+    border-radius: 999px;
+
+    font-weight: 600;
+
+    margin-bottom: 20px;
 }
 
 .placement-header h2 {
-  font-size: 3rem;
-  line-height: 1.2;
-  font-weight: 800;
+
+    font-size: 48px;
+
+    line-height: 1.15;
+
+    font-weight: 800;
+
+    margin-bottom: 15px;
+
 }
 
 .placement-header h2 span {
-  color: #ff8c00;
+
+    color: #ff7a00;
+
 }
 
 .placement-header p {
-  margin-top: 25px;
-  color: #cbd5e1;
-  font-size: 18px;
-  line-height: 1.8;
+
+    color: #cbd5e1;
+
+    font-size: 17px;
+
+    line-height: 1.8;
+
+    max-width: 650px;
+
+    margin: auto;
+
 }
 
-/* ===========================================
+/* =========================================================
    GRID
-=========================================== */
+========================================================= */
 
 .placement-grid {
-  display: grid;
-  grid-template-columns: 1fr 1fr 1fr;
-  gap: 35px;
-  align-items: center;
+
+    display: grid;
+
+    grid-template-columns: 1fr 330px 1fr;
+
+    gap: 25px;
+
+    align-items: center;
+
 }
 
-/* ===========================================
+/* =========================================================
    GLASS CARD
-=========================================== */
+========================================================= */
 
 .placement-card,
 .company-card-box {
-  background: rgba(255,255,255,.05);
-  backdrop-filter: blur(18px);
-  border: 1px solid rgba(255,255,255,.08);
-  border-radius: 24px;
-  padding: 35px;
-  transition: .35s;
+
+    background: rgba(255, 255, 255, .05);
+
+    backdrop-filter: blur(20px);
+
+    border: 1px solid rgba(255, 255, 255, .08);
+
+    border-radius: 24px;
+
+    padding: 28px;
+
+    transition: .35s ease;
+
 }
 
 .placement-card:hover,
 .company-card-box:hover {
-  transform: translateY(-8px);
-  border-color: rgba(255,140,0,.45);
-  box-shadow: 0 30px 60px rgba(0,0,0,.35);
+
+    transform: translateY(-8px);
+
+    border-color: rgba(255, 122, 0, .45);
+
+    box-shadow: 0 30px 60px rgba(0, 0, 0, .35);
+
 }
 
-/* ===========================================
+/* =========================================================
    FEATURES
-=========================================== */
+========================================================= */
 
 .placement-card h3 {
-  font-size: 28px;
-  margin-bottom: 25px;
+
+    font-size: 30px;
+
+    margin-bottom: 24px;
+
 }
 
 .feature-list {
-  display: flex;
-  flex-direction: column;
-  gap: 18px;
+
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 18px;
+
 }
 
 .feature-item {
-  display: flex;
-  align-items: center;
-  gap: 14px;
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 14px;
+
 }
 
 .feature-icon {
-  color: #ff8c00;
-  flex-shrink: 0;
+
+    color: #ff7a00;
+
+    flex-shrink: 0;
+
 }
 
 .feature-item span {
-  color: #f1f5f9;
-  font-size: 17px;
+
+    font-size: 16px;
+
+    color: #f8fafc;
+
 }
 
-/* ===========================================
+/* =========================================================
    BUTTONS
-=========================================== */
+========================================================= */
 
 .placement-buttons {
-  display: flex;
-  gap: 15px;
-  margin-top: 35px;
-  flex-wrap: wrap;
+
+    display: flex;
+
+    gap: 15px;
+
+    margin-top: 30px;
+
+    flex-wrap: wrap;
+
 }
 
 .primary-btn-placement {
-  display: inline-flex;
-  align-items: center;
-  gap: 10px;
-  background: linear-gradient(135deg,#ff8c00,#ff6200);
-  color: white;
-  text-decoration: none;
-  padding: 15px 26px;
-  border-radius: 14px;
-  font-weight: 700;
-  transition: .35s;
+
+    display: inline-flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    gap: 10px;
+
+    padding: 14px 24px;
+
+    background: linear-gradient(135deg, #ff7a00, #ff5100);
+
+    color: #fff;
+
+    text-decoration: none;
+
+    font-weight: 700;
+
+    border-radius: 14px;
+
+    transition: .3s;
+
 }
 
 .primary-btn-placement:hover {
-  transform: translateY(-4px);
-  box-shadow: 0 15px 40px rgba(255,140,0,.35);
+
+    transform: translateY(-4px);
+
+    box-shadow: 0 12px 30px rgba(255, 122, 0, .35);
+
 }
 
 .secondary-btn-placement {
-  display: inline-flex;
-  align-items: center;
-  text-decoration: none;
-  color: white;
-  padding: 15px 26px;
-  border-radius: 14px;
-  border: 1px solid rgba(255,255,255,.15);
-  transition: .35s;
+
+    display: inline-flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    padding: 14px 24px;
+
+    border-radius: 14px;
+
+    border: 1px solid rgba(255, 255, 255, .15);
+
+    color: #fff;
+
+    text-decoration: none;
+
+    transition: .3s;
+
 }
 
 .secondary-btn-placement:hover {
-  background: rgba(255,255,255,.06);
+
+    background: rgba(255, 255, 255, .06);
+
 }
 
-/* ===========================================
+/* =========================================================
    STUDENT IMAGE
-=========================================== */
+========================================================= */
+
+.placement-center {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
 
 .student-wrapper {
-  position: relative;
-  display: flex;
-  justify-content: center;
-  align-items: center;
+
+    position: relative;
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    min-height: 340px;
+
 }
 
 .student-glow {
-  position: absolute;
-  width: 320px;
-  height: 320px;
-  border-radius: 50%;
-  background: radial-gradient(circle,#ff8c00 0%,transparent 70%);
-  filter: blur(30px);
+
+    position: absolute;
+
+    width: 270px;
+
+    height: 270px;
+
+    background: radial-gradient(circle, #ff7a00 0%, rgba(255, 122, 0, .35) 45%, transparent 75%);
+
+    border-radius: 50%;
+
+    filter: blur(55px);
+
+    animation: glowPulse 4s ease infinite;
+
 }
 
 .student-image {
-  width: 360px;
-  position: relative;
-  z-index: 2;
-  border-radius: 24px;
-  transition: .4s;
+
+    position: relative;
+
+    width: 380px;
+
+    border-radius: 22px;
+
+    z-index: 2;
+
+    object-fit: cover;
+
+    box-shadow:
+        0 25px 60px rgba(0, 0, 0, .45),
+        0 0 35px rgba(255, 122, 0, .18);
+
+    transition: .35s;
+
 }
 
 .student-image:hover {
-  transform: scale(1.05);
+
+    transform: translateY(-10px) scale(1.03);
+
 }
 
-/* ===========================================
+/* =========================================================
    FLOATING CARDS
-=========================================== */
+========================================================= */
 
 .floating-card {
-  position: absolute;
-  display: flex;
-  align-items: center;
-  gap: 12px;
-  background: rgba(255,255,255,.08);
-  backdrop-filter: blur(18px);
-  border: 1px solid rgba(255,255,255,.1);
-  border-radius: 16px;
-  padding: 14px 18px;
-  animation: floating 5s ease-in-out infinite;
+
+    position: absolute;
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 12px;
+
+    min-width: 170px;
+
+    background: rgba(255, 255, 255, .08);
+
+    border: 1px solid rgba(255, 255, 255, .12);
+
+    backdrop-filter: blur(18px);
+
+    padding: 12px 16px;
+
+    border-radius: 18px;
+
+    box-shadow: 0 18px 35px rgba(0, 0, 0, .28);
+
+    animation: floating 5s ease-in-out infinite;
+
+    z-index: 3;
+
 }
 
 .floating-card strong {
-  display: block;
-  font-size: 15px;
+
+    display: block;
+
+    font-size: 14px;
+
+    color: #fff;
+
 }
 
 .floating-card small {
-  color: #cbd5e1;
+
+    color: #cbd5e1;
+
+    font-size: 12px;
+
 }
 
 .floating-icon {
-  width: 42px;
-  height: 42px;
-  border-radius: 50%;
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  background: #ff8c00;
-  color: white;
+
+    width: 44px;
+
+    height: 44px;
+
+    border-radius: 50%;
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    background: linear-gradient(135deg, #ff7a00, #ff5100);
+
+    color: #fff;
+
+    flex-shrink: 0;
+
 }
 
+/* =========================================================
+   FLOATING POSITIONS
+========================================================= */
+
 .floating-1 {
-  top: 5%;
-  left: -10%;
+
+    top: 10px;
+
+    left: -70px;
+
 }
 
 .floating-2 {
-  top: 28%;
-  right: -10%;
+
+    top: 95px;
+
+    right: -75px;
+
 }
 
 .floating-3 {
-  bottom: 28%;
-  left: -12%;
+
+    bottom: 95px;
+
+    left: -75px;
+
 }
 
 .floating-4 {
-  bottom: 5%;
-  right: -12%;
+
+    bottom: 10px;
+
+    right: -70px;
+
 }
 
-@keyframes floating {
-  0% {
-    transform: translateY(0px);
-  }
-
-  50% {
-    transform: translateY(-12px);
-  }
-
-  100% {
-    transform: translateY(0px);
-  }
-}
-/* ===========================================
-   COMPANY GRID
-=========================================== */
+/* =========================================================
+   COMPANY SECTION
+========================================================= */
 
 .company-title {
-  display: flex;
-  align-items: center;
-  gap: 12px;
-  margin-bottom: 25px;
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 12px;
+
+    margin-bottom: 22px;
+
+}
+
+.company-title svg {
+
+    color: #ff7a00;
+
 }
 
 .company-title h3 {
-  font-size: 26px;
-  font-weight: 700;
+
+    font-size: 28px;
+
+    font-weight: 700;
+
 }
 
 .company-grid {
-  display: grid;
-  grid-template-columns: repeat(2, 1fr);
-  gap: 18px;
+
+    display: grid;
+
+    grid-template-columns: repeat(2, 1fr);
+
+    gap: 14px;
+
 }
 
 .company-card {
-  display: flex;
-  align-items: center;
-  gap: 12px;
-  text-decoration: none;
-  color: #fff;
-  padding: 14px;
-  border-radius: 14px;
-  background: rgba(255,255,255,.05);
-  border: 1px solid rgba(255,255,255,.08);
-  transition: .35s;
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 12px;
+
+    padding: 12px;
+
+    text-decoration: none;
+
+    color: #fff;
+
+    background: rgba(255, 255, 255, .05);
+
+    border: 1px solid rgba(255, 255, 255, .08);
+
+    border-radius: 16px;
+
+    transition: .35s;
+
 }
 
 .company-card:hover {
-  transform: translateY(-6px);
-  background: rgba(255,140,0,.12);
-  border-color: rgba(255,140,0,.45);
+
+    transform: translateY(-5px);
+
+    border-color: #ff7a00;
+
+    background: rgba(255, 122, 0, .12);
+
 }
 
 .company-card img {
-  width: 42px;
-  height: 42px;
-  object-fit: contain;
-  background: #fff;
-  border-radius: 10px;
-  padding: 6px;
+    width: 40px;
+    height: 40px;
+    object-fit: contain;
+    background: #fff;
+    padding: 8px;
+    border-radius: 10px;
 }
 
 .company-card span {
-  font-size: 15px;
-  font-weight: 600;
+
+    font-size: 15px;
+
+    font-weight: 600;
+
+    color: #fff;
+
 }
 
-/* ===========================================
-   STATISTICS
-=========================================== */
+/* =========================================================
+   ANIMATIONS
+========================================================= */
+
+@keyframes floating {
+
+    0% {
+
+        transform: translateY(0);
+
+    }
+
+    50% {
+
+        transform: translateY(-12px);
+
+    }
+
+    100% {
+
+        transform: translateY(0);
+
+    }
+
+}
+
+@keyframes glowPulse {
+
+    0% {
+
+        transform: scale(1);
+
+        opacity: .6;
+
+    }
+
+    50% {
+
+        transform: scale(1.15);
+
+        opacity: 1;
+
+    }
+
+    100% {
+
+        transform: scale(1);
+
+        opacity: .6;
+
+    }
+
+}
+
+/* =========================================================
+   PLACEMENT STATISTICS
+========================================================= */
 
 .placement-stats {
-  display: grid;
-  grid-template-columns: repeat(4,1fr);
-  gap: 24px;
-  margin-top: 80px;
+
+    margin-top: 35px;
+
+    display: grid;
+
+    grid-template-columns: repeat(4, 1fr);
+
+    gap: 22px;
+
 }
 
 .stat-card {
-  background: rgba(255,255,255,.05);
-  border: 1px solid rgba(255,255,255,.08);
-  backdrop-filter: blur(20px);
-  border-radius: 20px;
-  text-align: center;
-  padding: 35px 20px;
-  transition: .35s;
+
+    background: rgba(255, 255, 255, .05);
+
+    border: 1px solid rgba(255, 255, 255, .08);
+
+    backdrop-filter: blur(18px);
+
+    border-radius: 22px;
+
+    padding: 28px 20px;
+
+    text-align: center;
+
+    transition: .35s;
+
 }
 
 .stat-card:hover {
-  transform: translateY(-8px);
-  border-color: #ff8c00;
+
+    transform: translateY(-8px);
+
+    border-color: #ff7a00;
+
+    box-shadow: 0 18px 40px rgba(255, 122, 0, .18);
+
 }
 
 .stat-card h2 {
-  color: #ff8c00;
-  font-size: 40px;
-  margin-bottom: 12px;
+
+    color: #ff7a00;
+
+    font-size: 38px;
+
+    font-weight: 800;
+
+    margin-bottom: 10px;
+
 }
 
 .stat-card p {
-  color: #d1d5db;
-  font-size: 16px;
+
+    color: #d1d5db;
+
+    font-size: 15px;
+
+    font-weight: 500;
+
 }
 
-/* ===========================================
+/* =========================================================
    BOTTOM CTA
-=========================================== */
+========================================================= */
 
 .placement-bottom {
-  margin-top: 90px;
-  background: linear-gradient(135deg,#ff8c00,#ff6200);
-  border-radius: 26px;
-  padding: 50px;
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  gap: 40px;
+
+    margin-top: 40px;
+
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: center;
+
+    gap: 40px;
+
+    padding: 30px 40px;
+
+    border-radius: 26px;
+
+    background: linear-gradient(135deg, #ff7a00, #ff5100);
+
+    box-shadow: 0 25px 60px rgba(255, 122, 0, .25);
+
 }
 
 .placement-bottom h2 {
-  font-size: 38px;
-  margin-bottom: 15px;
+
+    font-size: 36px;
+
+    font-weight: 800;
+
+    margin-bottom: 12px;
+
+    color: #fff;
+
 }
 
 .placement-bottom p {
-  max-width: 650px;
-  line-height: 1.8;
+
+    color: rgba(255, 255, 255, .92);
+
+    font-size: 16px;
+
+    line-height: 1.8;
+
+    max-width: 650px;
+
 }
 
 .placement-bottom-buttons {
-  display: flex;
-  gap: 16px;
-  flex-wrap: wrap;
+
+    display: flex;
+
+    gap: 15px;
+
+    flex-wrap: wrap;
+
 }
 
 .placement-bottom .primary-btn-placement {
-  background: white;
-  color: #ff6200;
+
+    background: #fff;
+
+    color: #ff5a00;
+
+    font-weight: 700;
+
+}
+
+.placement-bottom .primary-btn-placement:hover {
+
+    background: #f8fafc;
+
 }
 
 .placement-bottom .secondary-btn-placement {
-  border: 2px solid white;
-  color: white;
-}
 
-/* ===========================================
-   TABLET
-=========================================== */
+    border: 2px solid rgba(255, 255, 255, .75);
 
-@media (max-width:1100px){
-
-  .placement-grid{
-    grid-template-columns:1fr;
-    gap:60px;
-  }
-
-  .placement-stats{
-    grid-template-columns:repeat(2,1fr);
-  }
-
-  .placement-bottom{
-    flex-direction:column;
-    text-align:center;
-  }
-
-  .placement-bottom-buttons{
-    justify-content:center;
-  }
+    color: #fff;
 
 }
 
-/* ===========================================
-   MOBILE
-=========================================== */
+.placement-bottom .secondary-btn-placement:hover {
 
-@media (max-width:768px){
-
-  .placement-section{
-    padding:70px 18px;
-  }
-
-  .placement-header h2{
-    font-size:2.2rem;
-  }
-
-  .placement-header p{
-    font-size:16px;
-  }
-
-  .student-image{
-    width:280px;
-  }
-
-  .floating-card{
-    position:relative;
-    margin-top:15px;
-    left:auto;
-    right:auto;
-    top:auto;
-    bottom:auto;
-  }
-
-  .company-grid{
-    grid-template-columns:1fr;
-  }
-
-  .placement-stats{
-    grid-template-columns:1fr;
-  }
-
-  .placement-bottom{
-    padding:35px 25px;
-  }
-
-  .placement-bottom h2{
-    font-size:28px;
-  }
-
-  .placement-buttons,
-  .placement-bottom-buttons{
-    flex-direction:column;
-  }
-
-  .primary-btn-placement,
-  .secondary-btn-placement{
-    justify-content:center;
-    width:100%;
-  }
+    background: rgba(255, 255, 255, .12);
 
 }
 
-/* ===========================================
-   LARGE DESKTOP
-=========================================== */
+/* =========================================================
+   PREMIUM HOVER EFFECTS
+========================================================= */
 
-@media (min-width:1500px){
+.company-card,
+.stat-card,
+.placement-card,
+.company-card-box {
 
-  .placement-container{
-    max-width:1500px;
-  }
-
-  .student-image{
-    width:430px;
-  }
+    will-change: transform;
 
 }
 
-/* ===========================================
-   SCROLLBAR
-=========================================== */
+.company-card:hover img {
 
-.company-grid::-webkit-scrollbar{
-  width:6px;
+    transform: scale(1.08);
+
+    transition: .3s;
+
 }
 
-.company-grid::-webkit-scrollbar-thumb{
-  background:#ff8c00;
-  border-radius:20px;
+.primary-btn-placement,
+.secondary-btn-placement {
+
+    transition: all .3s ease;
+
 }
+
+.primary-btn-placement:active,
+.secondary-btn-placement:active {
+
+    transform: scale(.97);
+
+}
+
+/* =========================================================
+   DESKTOP
+========================================================= */
+
+@media (max-width:1200px) {
+
+    .placement-grid {
+
+        grid-template-columns: 1fr;
+
+        gap: 18px;
+
+    }
+
+    .placement-center {
+
+        order: -1;
+
+    }
+
+    .placement-stats {
+
+        grid-template-columns: repeat(2, 1fr);
+
+    }
+
+}
+
+/* =========================================================
+   TABLET RESPONSIVE
+========================================================= */
+
+@media (max-width:992px) {
+
+    .placement-section {
+
+        padding: 55px 18px;
+
+    }
+
+    .placement-header {
+
+        margin-bottom: 30px;
+
+    }
+
+    .placement-header h2 {
+
+        font-size: 38px;
+
+    }
+
+    .placement-header p {
+
+        font-size: 15px;
+
+    }
+
+    .placement-grid {
+
+        grid-template-columns: 1fr;
+
+        gap: 35px;
+
+    }
+
+    .placement-left {
+
+        order: 2;
+
+    }
+
+    .placement-center {
+
+        order: 1;
+
+    }
+
+    .placement-right {
+
+        order: 3;
+
+    }
+
+    .student-wrapper {
+
+        min-height: 350px;
+
+    }
+
+    .student-image {
+
+        width: 220px;
+
+    }
+
+    .student-glow {
+
+        width: 420px;
+        height: 420px;
+
+    }
+
+    .floating-card {
+
+        transform: scale(.82);
+
+    }
+
+    .placement-stats {
+
+        grid-template-columns: repeat(2, 1fr);
+
+        gap: 16px;
+
+    }
+
+    .placement-bottom {
+
+        flex-direction: column;
+
+        text-align: center;
+
+        padding: 35px;
+
+    }
+
+    .placement-bottom-buttons {
+
+        justify-content: center;
+
+    }
+
+}
+
+/* =========================================================
+   MOBILE RESPONSIVE
+========================================================= */
+
+@media (max-width:768px) {
+
+    .placement-section {
+
+        padding: 60px 20px;
+
+    }
+
+    .placement-header h2 {
+
+        font-size: 30px;
+
+    }
+
+    .placement-header p {
+
+        font-size: 14px;
+
+        line-height: 1.7;
+
+    }
+
+    .placement-badge {
+
+        font-size: 13px;
+
+        padding: 8px 15px;
+
+    }
+
+    .placement-card,
+
+    .company-card-box {
+
+        padding: 22px;
+
+    }
+
+    .placement-card h3 {
+
+        font-size: 24px;
+
+    }
+
+    .feature-item span {
+
+        font-size: 15px;
+
+    }
+
+    .placement-buttons {
+
+        flex-direction: column;
+
+    }
+
+    .primary-btn-placement,
+
+    .secondary-btn-placement {
+
+        width: 100%;
+
+    }
+
+    .student-wrapper {
+
+        min-height: 280px;
+
+    }
+
+    .student-image {
+
+        width: 180px;
+
+    }
+
+    .student-glow {
+
+        width: 180px;
+
+        height: 180px;
+
+    }
+
+    .floating-card {
+
+        position: relative;
+
+        left: auto;
+
+        right: auto;
+
+        top: auto;
+
+        bottom: auto;
+
+        margin: 12px auto;
+
+        animation: none;
+
+        width: 100%;
+
+        max-width: 260px;
+
+    }
+
+    .company-grid {
+
+        grid-template-columns: 1fr;
+
+    }
+
+    .company-card {
+
+        justify-content: flex-start;
+
+    }
+
+    .placement-stats {
+
+        grid-template-columns: 1fr;
+
+    }
+
+    .stat-card h2 {
+
+        font-size: 30px;
+
+    }
+
+    .placement-bottom {
+
+        padding: 28px 22px;
+
+    }
+
+    .placement-bottom h2 {
+
+        font-size: 28px;
+
+    }
+
+    .placement-bottom p {
+
+        font-size: 14px;
+
+    }
+
+    .placement-bottom-buttons {
+
+        flex-direction: column;
+
+        width: 100%;
+
+    }
+
+    .placement-bottom-buttons a {
+
+        width: 100%;
+
+    }
+
+}
+
+/* =========================================================
+   SMALL MOBILE
+========================================================= */
+
+@media (max-width:480px) {
+
+    .placement-header h2 {
+
+        font-size: 26px;
+
+    }
+
+    .student-image {
+
+        width: 160px;
+
+    }
+
+    .student-glow {
+
+        width: 160px;
+
+        height: 160px;
+
+    }
+
+    .company-card {
+
+        padding: 10px;
+
+    }
+
+    .company-card span {
+
+        font-size: 14px;
+
+    }
+
+    .stat-card {
+
+        padding: 22px 14px;
+
+    }
+
+}
+
+/* =========================================================
+   PREMIUM ANIMATIONS
+========================================================= */
+
+html {
+    scroll-behavior: smooth;
+}
+
+.placement-section * {
+    box-sizing: border-box;
+}
+
+.placement-card,
+.company-card-box,
+.stat-card,
+.company-card,
+.primary-btn-placement,
+.secondary-btn-placement,
+.student-image,
+.floating-card {
+
+    transition: all .35s ease;
+
+}
+
+/* =========================================================
+   HOVER EFFECTS
+========================================================= */
+
+.placement-card:hover {
+
+    transform: translateY(-10px);
+
+    box-shadow:
+        0 25px 60px rgba(0, 0, 0, .35),
+        0 0 25px rgba(255, 122, 0, .12);
+
+}
+
+.company-card-box:hover {
+
+    transform: translateY(-10px);
+
+}
+
+.stat-card:hover h2 {
+
+    transform: scale(1.08);
+
+}
+
+.student-image:hover {
+
+    transform: translateY(-10px) scale(1.04);
+
+    box-shadow:
+        0 35px 70px rgba(0, 0, 0, .45),
+        0 0 40px rgba(255, 122, 0, .25);
+
+}
+
+.company-card:hover img {
+
+    transform: rotate(-5deg) scale(1.1);
+
+}
+
+.primary-btn-placement:hover {
+
+    transform: translateY(-4px);
+
+}
+
+.secondary-btn-placement:hover {
+
+    transform: translateY(-4px);
+
+}
+
+/* =========================================================
+   GLASS EFFECT
+========================================================= */
+
+.placement-card,
+.company-card-box,
+.company-card,
+.stat-card,
+.floating-card {
+
+    backdrop-filter: blur(18px);
+
+    -webkit-backdrop-filter: blur(18px);
+
+}
+
+/* =========================================================
+   ORANGE GLOW
+========================================================= */
+
+.placement-section::before {
+
+    content: "";
+
+    position: absolute;
+
+    width: 420px;
+
+    height: 420px;
+
+    border-radius: 50%;
+
+    background: rgba(255, 122, 0, .08);
+
+    filter: blur(120px);
+
+    top: -120px;
+
+    right: -120px;
+
+    pointer-events: none;
+
+}
+
+.placement-section::after {
+
+    content: "";
+
+    position: absolute;
+
+    width: 350px;
+
+    height: 350px;
+
+    border-radius: 50%;
+
+    background: rgba(37, 99, 235, .08);
+
+    filter: blur(120px);
+
+    left: -100px;
+
+    bottom: -100px;
+
+    pointer-events: none;
+
+}
+
+/* =========================================================
+   CUSTOM SCROLLBAR
+========================================================= */
+
+::-webkit-scrollbar {
+
+    width: 8px;
+
+}
+
+::-webkit-scrollbar-thumb {
+
+    background: #ff7a00;
+
+    border-radius: 50px;
+
+}
+
+::-webkit-scrollbar-track {
+
+    background: #111827;
+
+}
+
+/* =========================================================
+   SELECTION
+========================================================= */
+
+::selection {
+
+    background: #ff7a00;
+
+    color: #fff;
+
+}
+
+/* =========================================================
+   ACCESSIBILITY
+========================================================= */
+
+.primary-btn-placement:focus,
+.secondary-btn-placement:focus {
+
+    outline: 3px solid rgba(255, 122, 0, .4);
+
+    outline-offset: 3px;
+
+}
+
+/* =========================================================
+   PERFORMANCE
+========================================================= */
+
+.student-image,
+.company-card,
+.stat-card,
+.floating-card {
+
+    will-change: transform;
+
+}
+
+/* =========================================================
+   FINAL POLISH
+========================================================= */
+
+.company-card img {
+
+    transition: .35s;
+
+}
+
+.company-card:hover {
+
+    background: rgba(255, 122, 0, .15);
+
+}
+
+.feature-item {
+
+    transition: .25s;
+
+}
+
+.feature-item:hover {
+
+    transform: translateX(8px);
+
+}
+
+.feature-icon {
+
+    transition: .25s;
+
+}
+
+.feature-item:hover .feature-icon {
+
+    color: #ff9d28;
+
+    transform: scale(1.15);
+
+}
+
+.placement-header h2 {
+
+    letter-spacing: -1px;
+
+}
+
+.placement-bottom {
+
+    overflow: hidden;
+
+    position: relative;
+
+}
+
+.placement-bottom::before {
+
+    content: "";
+
+    position: absolute;
+
+    inset: 0;
+
+    background: linear-gradient(120deg,
+            transparent,
+            rgba(255, 255, 255, .08),
+            transparent);
+
+    transform: translateX(-100%);
+
+    animation: shine 5s infinite;
+
+}
+
+@keyframes shine {
+
+    100% {
+
+        transform: translateX(100%);
+
+    }
+
+}
+
+/* =========================================================
+   END OF FILE
+========================================================= */

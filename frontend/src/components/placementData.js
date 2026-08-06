@@ -1,6 +1,5 @@
 export const placementData = {
-  studentImage:
-    "https://images.unsplash.com/photo-1560250097-0b93528c311a?w=700",
+studentImage: "/Student.png",
 
   features: [
     "Resume & Profile Building",
@@ -50,45 +49,45 @@ export const placementData = {
   ],
 
   companies: [
-    {
-      name: "Google",
-      logo: "https://logo.clearbit.com/google.com",
-      website: "https://www.google.com"
-    },
-    {
-      name: "Microsoft",
-      logo: "https://logo.clearbit.com/microsoft.com",
-      website: "https://www.microsoft.com"
-    },
-    {
-      name: "Amazon",
-      logo: "https://logo.clearbit.com/amazon.com",
-      website: "https://www.amazon.com"
-    },
-    {
-      name: "Infosys",
-      logo: "https://logo.clearbit.com/infosys.com",
-      website: "https://www.infosys.com"
-    },
-    {
-      name: "TCS",
-      logo: "https://logo.clearbit.com/tcs.com",
-      website: "https://www.tcs.com"
-    },
-    {
-      name: "Accenture",
-      logo: "https://logo.clearbit.com/accenture.com",
-      website: "https://www.accenture.com"
-    },
-    {
-      name: "IBM",
-      logo: "https://logo.clearbit.com/ibm.com",
-      website: "https://www.ibm.com"
-    },
-    {
-      name: "Capgemini",
-      logo: "https://logo.clearbit.com/capgemini.com",
-      website: "https://www.capgemini.com"
-    }
-  ]
+  {
+    name: "Google",
+    logo: "https://cdn.simpleicons.org/google",
+    website: "https://www.google.com"
+  },
+  {
+    name: "Microsoft",
+    logo: "https://cdn.simpleicons.org/microsoft",
+    website: "https://www.microsoft.com"
+  },
+  {
+    name: "Amazon",
+    logo: "https://cdn.simpleicons.org/amazon",
+    website: "https://www.amazon.com"
+  },
+  {
+    name: "Infosys",
+    logo: "https://cdn.simpleicons.org/infosys",
+    website: "https://www.infosys.com"
+  },
+  {
+    name: "TCS",
+    logo: "https://cdn.simpleicons.org/tcs",
+    website: "https://www.tcs.com"
+  },
+  {
+    name: "Accenture",
+    logo: "https://cdn.simpleicons.org/accenture",
+    website: "https://www.accenture.com"
+  },
+  {
+    name: "IBM",
+    logo: "https://cdn.simpleicons.org/ibm",
+    website: "https://www.ibm.com"
+  },
+  {
+    name: "Capgemini",
+    logo: "https://cdn.simpleicons.org/capgemini",
+    website: "https://www.capgemini.com"
+  }
+]
 };

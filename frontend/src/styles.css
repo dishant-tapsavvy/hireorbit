@@ -342,15 +342,18 @@ textarea {
 }
 
 .hero-person {
-  bottom: -52px;
-  filter: drop-shadow(0 26px 34px rgba(0, 0, 0, 0.45));
-  height: 385px;
-  left: 50%;
-  object-fit: contain;
-  object-position: center bottom;
   position: absolute;
+  left: 50%;
+  bottom: -140px;        /* खाली ने */
   transform: translateX(-50%);
+
+  height: 480px;         /* image मोठी */
   width: auto;
+
+  object-fit: contain;
+  object-position: top center;   /* वरचा भाग दाखव */
+
+  filter: drop-shadow(0 26px 34px rgba(0,0,0,.45));
   z-index: 2;
 }
 

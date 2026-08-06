@@ -3,7 +3,7 @@ import React, { useEffect, useState } from "react";
 import { getSiteContent, submitContactRequest } from "../api/client.js";
 import { useLiveStats } from "../realtime/useLiveStats.js";
 import { fallbackContent } from "./fallbackContent.js";
-import Placement from "./Placement";
+import Placement from "../../components/Placement";
 const courseIcons = [Code2, GraduationCap, BookOpen, Network, DatabaseZap];
 const pageTitles = {
   home: "Home",
@@ -251,8 +251,8 @@ function Hero({ content, liveStats }) {
     <section className="hero" id="home">
       <div className="hero-copy">
         <h1>
-          <span>Your Career.</span>
-          <span>Our Commitment.</span>
+          <span>Launch Your IT Career</span>
+          <span>With Industry Experts.</span>
           <span className="orange-text">Your Success</span>
           <span>is Our Mission.</span>
         </h1>
