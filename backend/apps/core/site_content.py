@@ -2,7 +2,7 @@ SITE_CONTENT = {
     "brand": {
         "name": "HireOrbit Institute",
         "phone": "8263990842",
-        "email": "info@hireorbit.com",
+        "email": "support@hireorbitinstitute.com",
         "address": "Baner, Pune, Maharashtra, India 411045",
     },
     "hero": {
