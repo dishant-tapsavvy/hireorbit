@@ -549,10 +549,20 @@ textarea {
   color: #fff;
 }
 
-.course-grid {
+/* .course-grid {
   display: grid;
   gap: 14px;
   grid-template-columns: repeat(5, minmax(0, 1fr));
+} */
+
+.course-grid{
+    display:grid;
+    grid-template-columns:repeat(5,1fr);
+    gap:18px;
+}
+
+.course-card:last-child{
+    grid-column:2/5;
 }
 
 .course-card,

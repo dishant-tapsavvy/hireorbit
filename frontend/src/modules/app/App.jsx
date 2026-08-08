@@ -34,6 +34,15 @@ function navigateTo(route) {
 }
 
 export function App() {
+    const [selectedCategory, setSelectedCategory] = useState("All");
+
+  const categories = [
+    "All",
+    "Full Stack",
+    "Data Science",
+    "DevOps",
+    "Testing"
+  ];
   const [content, setContent] = useState(fallbackContent);
   const [route, setRoute] = useState(getRoute);
   const liveStats = useLiveStats();
@@ -72,7 +81,12 @@ export function App() {
         ? content.testimonials
         : fallbackContent.testimonials,
   };
-
+const filteredCourses =
+  selectedCategory === "All"
+    ? safeContent.courses
+    : safeContent.courses.filter(
+        (course) => course.category === selectedCategory
+      );
   function handleMainClick(event) {
     const interactiveTarget = event.target.closest("a, button, input, select, textarea, form");
     if (interactiveTarget) {
@@ -85,8 +99,20 @@ export function App() {
     <>
       <Header brand={safeContent.brand} route={route} onNavigate={navigateTo} />
       <main onClick={handleMainClick}>
-        {route === "home" && <HomePage content={safeContent} liveStats={liveStats} />}
-        {route === "courses" && <CoursesPage courses={safeContent.courses} />}
+        {route === "home" && <HomePage
+    content={safeContent}
+    liveStats={liveStats}
+    selectedCategory={selectedCategory}
+    setSelectedCategory={setSelectedCategory}
+    filteredCourses={filteredCourses}
+/>}
+{route === "courses" && (
+  <CoursesPage
+    courses={filteredCourses}
+    selectedCategory={selectedCategory}
+    setSelectedCategory={setSelectedCategory}
+  />
+)}
         {route === "placements" && <PlacementsPage partners={safeContent.partners} />}
         {route === "about" && <AboutPage benefits={safeContent.benefits} />}
         {route === "testimonials" && <TestimonialsPage testimonials={safeContent.testimonials} />}
@@ -158,11 +184,22 @@ function Header({ brand, route, onNavigate }) {
   );
 }
 
-function HomePage({ content, liveStats }) {
+function HomePage({
+    content,
+    liveStats,
+    selectedCategory,
+    setSelectedCategory,
+    filteredCourses
+}) {
   return (
     <>
       <Hero content={content} liveStats={liveStats} />
-      <Courses courses={content.courses} compact />
+      <Courses
+    courses={filteredCourses}
+    compact
+    selectedCategory={selectedCategory}
+    setSelectedCategory={setSelectedCategory}
+/>
       <Placement />
       <Benefits benefits={content.benefits} compact />
       <SocialProof testimonials={content.testimonials} courses={content.courses} compact />
@@ -181,11 +218,19 @@ function PageHero({ title, highlight, subtitle }) {
   );
 }
 
-function CoursesPage({ courses }) {
+function CoursesPage({
+  courses,
+  selectedCategory,
+  setSelectedCategory,
+}) {
   return (
     <>
       <PageHero title="Explore Our Courses" highlight="Courses" subtitle="Choose a job-ready path and talk to our team for batch details." />
-      <Courses courses={courses} />
+      <Courses
+  courses={filteredCourses}
+  selectedCategory={selectedCategory}
+  setSelectedCategory={setSelectedCategory}
+/>
     </>
   );
 }
@@ -273,7 +318,7 @@ function Hero({ content, liveStats }) {
           <small>No job, no full payment</small>
         </div>
         <div className="hero-list">
-          <span><Star fill="currentColor" />7+ Years of Experience</span>
+          <span><Star fill="currentColor" />Placement-Focused Training</span>
           <span><GraduationCap />Expert Trainers & Mentors</span>
           <span><Lightbulb />Industry Oriented Training</span>
           <span><Target />100% Placement Assistance</span>
@@ -296,15 +341,34 @@ function Hero({ content, liveStats }) {
   );
 }
 
-function Courses({ courses, compact = false }) {
+function Courses({
+    courses,
+    compact = false,
+    selectedCategory,
+    setSelectedCategory
+}) {
+  const categories = [
+  { label: "All Courses", value: "All" },
+  { label: "Full Stack Development", value: "Full Stack" },
+  { label: "Data Science & AI", value: "Data Science" },
+  { label: "DevOps & Cloud", value: "DevOps" },
+  { label: "Testing", value: "Testing" },
+];
   return (
     <section className={`section ${compact ? "compact-section" : ""}`} id="courses">
       <SectionTitle title="Top In-Demand Courses" highlight="Courses" subtitle="Industry-focused training to make you job-ready" />
-      <div className="tabs" aria-label="Course categories">
-        {["All Courses", "Full Stack Development", "Data Science & AI", "DevOps & Cloud", "Testing"].map((tab, index) => (
-          <button className={index === 0 ? "active" : ""} key={tab}>{tab}</button>
-        ))}
-      </div>
+
+<div className="tabs">
+    {categories.map((tab) => (
+        <button
+            key={tab.value}
+            className={selectedCategory === tab.value ? "active" : ""}
+            onClick={() => setSelectedCategory(tab.value)}
+        >
+            {tab.label}
+        </button>
+    ))}
+</div>
       <div className="course-grid">
         {courses.map((course, index) => {
           const Icon = courseIcons[index % courseIcons.length];

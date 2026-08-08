@@ -112,16 +112,11 @@
    GRID
 ========================================================= */
 
-.placement-grid {
-
-    display: grid;
-
-    grid-template-columns: 1fr 330px 1fr;
-
-    gap: 25px;
-
-    align-items: center;
-
+.placement-grid{
+    display:grid;
+    grid-template-columns:repeat(3,minmax(0,1fr));
+    gap:30px;
+    align-items:center;
 }
 
 /* =========================================================
@@ -292,18 +287,13 @@
     align-items: center;
 }
 
-.student-wrapper {
-
-    position: relative;
-
-    display: flex;
-
-    justify-content: center;
-
-    align-items: center;
-
-    min-height: 340px;
-
+.student-wrapper{
+    position:relative;
+    width:100%;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    min-height:520px;
 }
 
 .student-glow {
@@ -324,24 +314,11 @@
 
 }
 
-.student-image {
-
-    position: relative;
-
-    width: 380px;
-
-    border-radius: 22px;
-
-    z-index: 2;
-
-    object-fit: cover;
-
-    box-shadow:
-        0 25px 60px rgba(0, 0, 0, .45),
-        0 0 35px rgba(255, 122, 0, .18);
-
-    transition: .35s;
-
+.student-image{
+    width:320px;
+    max-width:100%;
+    height:auto;
+    border-radius:20px;
 }
 
 .student-image:hover {
@@ -830,106 +807,32 @@
    TABLET RESPONSIVE
 ========================================================= */
 
-@media (max-width:992px) {
+@media (max-width:992px){
 
-    .placement-section {
+.placement-grid{
+    grid-template-columns:1fr;
+    gap:40px;
+}
 
-        padding: 55px 18px;
+.placement-left{
+    order:2;
+}
 
-    }
+.placement-center{
+    order:1;
+}
 
-    .placement-header {
+.placement-right{
+    order:3;
+}
 
-        margin-bottom: 30px;
+.student-wrapper{
+    min-height:420px;
+}
 
-    }
-
-    .placement-header h2 {
-
-        font-size: 38px;
-
-    }
-
-    .placement-header p {
-
-        font-size: 15px;
-
-    }
-
-    .placement-grid {
-
-        grid-template-columns: 1fr;
-
-        gap: 35px;
-
-    }
-
-    .placement-left {
-
-        order: 2;
-
-    }
-
-    .placement-center {
-
-        order: 1;
-
-    }
-
-    .placement-right {
-
-        order: 3;
-
-    }
-
-    .student-wrapper {
-
-        min-height: 350px;
-
-    }
-
-    .student-image {
-
-        width: 220px;
-
-    }
-
-    .student-glow {
-
-        width: 420px;
-        height: 420px;
-
-    }
-
-    .floating-card {
-
-        transform: scale(.82);
-
-    }
-
-    .placement-stats {
-
-        grid-template-columns: repeat(2, 1fr);
-
-        gap: 16px;
-
-    }
-
-    .placement-bottom {
-
-        flex-direction: column;
-
-        text-align: center;
-
-        padding: 35px;
-
-    }
-
-    .placement-bottom-buttons {
-
-        justify-content: center;
-
-    }
+.student-image{
+    width:260px;
+}
 
 }
 
@@ -937,214 +840,120 @@
    MOBILE RESPONSIVE
 ========================================================= */
 
-@media (max-width:768px) {
-
-    .placement-section {
-
-        padding: 60px 20px;
-
-    }
-
-    .placement-header h2 {
-
-        font-size: 30px;
-
-    }
-
-    .placement-header p {
-
-        font-size: 14px;
-
-        line-height: 1.7;
-
-    }
-
-    .placement-badge {
-
-        font-size: 13px;
-
-        padding: 8px 15px;
-
-    }
-
-    .placement-card,
-
-    .company-card-box {
-
-        padding: 22px;
-
-    }
-
-    .placement-card h3 {
-
-        font-size: 24px;
-
-    }
-
-    .feature-item span {
-
-        font-size: 15px;
-
-    }
-
-    .placement-buttons {
-
-        flex-direction: column;
-
-    }
-
-    .primary-btn-placement,
-
-    .secondary-btn-placement {
-
-        width: 100%;
-
-    }
-
-    .student-wrapper {
-
-        min-height: 280px;
-
-    }
-
-    .student-image {
-
-        width: 180px;
-
-    }
-
-    .student-glow {
-
-        width: 180px;
-
-        height: 180px;
-
-    }
-
-    .floating-card {
-
-        position: relative;
-
-        left: auto;
-
-        right: auto;
-
-        top: auto;
-
-        bottom: auto;
-
-        margin: 12px auto;
-
-        animation: none;
-
-        width: 100%;
-
-        max-width: 260px;
-
-    }
-
-    .company-grid {
-
-        grid-template-columns: 1fr;
-
-    }
-
-    .company-card {
-
-        justify-content: flex-start;
-
-    }
-
-    .placement-stats {
-
-        grid-template-columns: 1fr;
-
-    }
-
-    .stat-card h2 {
-
-        font-size: 30px;
-
-    }
-
-    .placement-bottom {
-
-        padding: 28px 22px;
-
-    }
-
-    .placement-bottom h2 {
-
-        font-size: 28px;
-
-    }
-
-    .placement-bottom p {
-
-        font-size: 14px;
-
-    }
-
-    .placement-bottom-buttons {
-
-        flex-direction: column;
-
-        width: 100%;
-
-    }
-
-    .placement-bottom-buttons a {
-
-        width: 100%;
-
-    }
-
+@media (max-width:768px){
+
+.placement-grid{
+    grid-template-columns:1fr;
+    gap:30px;
+}
+
+.placement-header h2{
+    font-size:32px;
+}
+
+.student-wrapper{
+    min-height:auto;
+    display:flex;
+    flex-direction:column;
+}
+
+.student-image{
+    width:220px;
+}
+
+.floating-card{
+    position:relative;
+    left:auto;
+    right:auto;
+    top:auto;
+    bottom:auto;
+    width:100%;
+    max-width:280px;
+    margin:10px auto;
+    animation:none;
+}
+
+.company-grid{
+    grid-template-columns:1fr;
+}
+
+.placement-stats{
+    grid-template-columns:1fr;
+}
+
+.placement-bottom{
+    flex-direction:column;
+    text-align:center;
+}
+
+.placement-bottom-buttons{
+    width:100%;
+    display:flex;
+    flex-direction:column;
+}
+
+.primary-btn-placement,
+.secondary-btn-placement{
+    width:100%;
+}
 }
 
 /* =========================================================
    SMALL MOBILE
 ========================================================= */
 
-@media (max-width:480px) {
+@media (max-width:480px){
 
-    .placement-header h2 {
+.student-image{
+    width:170px;
+}
 
-        font-size: 26px;
+.placement-header h2{
+    font-size:26px;
+}
 
-    }
+.placement-card,
+.company-card-box{
+    padding:18px;
+}
 
-    .student-image {
+}
 
-        width: 160px;
+@media (max-width:768px){
 
-    }
+.hero-visual{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    min-height:auto;
+    margin-top:20px;
+}
 
-    .student-glow {
+.portrait-glow{
+    width:260px;
+    height:260px;
+}
 
-        width: 160px;
+.hero-person{
+    width:100%;
+    max-width:220px;
+    height:auto;
+}
 
-        height: 160px;
+.placement-badge{
+    transform:scale(.8);
+}
+}
+@media (max-width:480px){
 
-    }
+.hero-person{
+    max-width:180px;
+}
 
-    .company-card {
-
-        padding: 10px;
-
-    }
-
-    .company-card span {
-
-        font-size: 14px;
-
-    }
-
-    .stat-card {
-
-        padding: 22px 14px;
-
-    }
-
+.portrait-glow{
+    width:220px;
+    height:220px;
+}
 }
 
 /* =========================================================
